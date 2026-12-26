@@ -1,6 +1,7 @@
 # CarTracker
 
 An Android app for your own [Traccar](https://www.traccar.org) server. See where your car is, get alerts the moment something happens, look back at trips and control the tracker, all without Google keys, Firebase or a third-party cloud.
+
 <p align="right">
   <a href="https://www.buymeacoffee.com/bornaradusin">
     <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="140">
